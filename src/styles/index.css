@@ -1,0 +1,58 @@
+body {
+  background-color: hsl(196, 82%, 94%);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  text-transform: capitalize;
+  margin-top: 2rem;
+}
+
+.container {
+  background-color: #fff;
+  padding: 1rem;
+  margin: 1rem 0;
+  position: relative;
+  border-radius: 1rem;
+}
+
+.container div img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+main {
+  display: grid;
+  gap: 2rem;
+  padding: 3rem;
+}
+
+@media screen and (min-width: 786px) {
+  main {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+h2,
+h3 {
+  text-align: center;
+}
+
+h3 {
+  font-size: 1rem;
+  color: hsl(182, 35%, 25%);
+  letter-spacing: 3px;
+}
+
+.numberTag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0.5rem;
+  background-color: brown;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 1rem 0 1rem 0;
+}

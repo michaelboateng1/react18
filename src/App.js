@@ -1,5 +1,9 @@
+import BookList from "./BookList";
+
+import "./styles/index.css";
+
 const App = () => {
-  return <h1>Hello World</h1>;
+  return <BookList />;
 };
 
 export default App;
